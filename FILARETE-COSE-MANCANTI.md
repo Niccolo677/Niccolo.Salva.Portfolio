@@ -7,6 +7,22 @@ Siti online:
 - Sito vetrina: https://asd-filarete.vercel.app
 - CampoBase (app): https://campobase-filarete.campobase-cloudflare.workers.dev
 
+## PRIME COSE DA FARE
+
+1. **Under 12:** mancano tutti i dati e le foto
+2. **Next Gen:** mancano tutti i dati e le foto
+3. **Filarete:** mancano foto e alcuni dati
+4. **Foto del dirigente**
+5. **Foto dei mister**
+6. **Chi ha pagato le quote**
+7. **Chi ha la visita medica**
+8. **Campionato Under 12**
+9. **Scegliere il nuovo font**
+10. **File di CampoBase originale di Jack** (prettato)
+11. **File Figma** con le immagini della Prima squadra
+
+---
+
 ## 0. Sezioni del sito (dalla tua lista dell'11 dicembre)
 
 | Sezione | Stato | Cosa manca |
