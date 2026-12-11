@@ -7,6 +7,21 @@ Siti online:
 - Sito vetrina: https://asd-filarete.vercel.app
 - CampoBase (app): https://campobase-filarete.campobase-cloudflare.workers.dev
 
+## 0. Sezioni del sito (dalla tua lista dell'11 dicembre)
+
+| Sezione | Stato | Cosa manca |
+|---|---|---|
+| Società | c'è | aggiornare con "Info società" di Drive |
+| News (partite, calendario, eventi) | **manca** | creare la sezione |
+| Squadre e attività sportiva | in parte | cariche associative; campo/stadio e orari di allenamento per categoria |
+| Rose (atleti, allenatori, staff) | in parte | foto Prima squadra, ritagli Next Gen, allenatori e staff |
+| Storia | c'è | verificare squadre/sport nel tempo, successi, foto d'epoca |
+| Albo d'oro | **manca** | creare la sezione (servono i dati dei titoli e qualche numero) |
+| Foto | **manca** | creare la galleria (servono le foto) |
+| Contatti | **manca** | presidente, vicepresidente, segretario, sede, email, telefono, Instagram, Facebook |
+
+Stato basato sulle sessioni precedenti, non verificato sul sito online. Versione grafica: `Filarete-cosa-manca.pdf`.
+
 ---
 
 ## 1. Da fare per primo (serve una tua decisione o un'azione tua)
